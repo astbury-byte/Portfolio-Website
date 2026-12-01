@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+	<link rel="icon" type="image/png" href="favicon-32x32.png">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #FFF9F5;
+            color: #397C80;
+        }
+
+        /* Banner */
+        .banner {
+            position: relative;
+            width: 100%;
+        }
+
+        .banner img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .banner-text {
+            position: absolute;
+            top: 68%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 90%;
+            text-align: center;
+        }
+
+        .banner-text h1 {
+            font-family: Georgia, serif;
+            font-size: 48px;
+            color: #754A58;
+            margin: 0;
+        }
+
+        /* Navigation */
+        .page-navigation {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 25px 20px;
+        }
+
+        .page-navigation a {
+            text-decoration: none;
+            background-color: #397C80;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 6px;
+            font-size: 15px;
+            transition: background-color 0.3s;
+        }
+
+        .page-navigation a:hover {
+            background-color: #E8C9D0;
+        }
+
+        /* Project Sections */
+        .project-section {
+            padding: 55px 7%;
+        }
+
+        .graphic-section,
+        .concept-section {
+            background-color: #FFF9F5;
+        }
+
+        .ux-section {
+            background-color: #F3E2E2;
+        }
+
+        .project-section h2 {
+            font-family: Georgia, serif;
+            color: #754A58;
+            text-align: center;
+            font-size: 32px;
+            margin-top: 0;
+            margin-bottom: 35px;
+        }
+
+        /* Project Grid */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .project-card {
+            text-align: center;
+        }
+
+        .project-image {
+            background-color: #E8C9D0;
+            padding: 10px;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .project-image:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-image img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .project-card h3 {
+            color: #397C80;
+            font-size: 19px;
+            margin: 18px 0 8px;
+        }
+
+        .project-card p {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .project-card a {
+            text-decoration: none;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #397C80;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            font-size: 14px;
+        }
+
+        /* Responsive Layout */
+        @media (max-width: 768px) {
+            .banner-text h1 {
+                font-size: 34px;
+            }
+
+            .project-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 25px;
+            }
+
+            .project-section {
+                padding: 40px 5%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .banner-text h1 {
+                font-size: 23px;
+            }
+
+            .page-navigation {
+                gap: 12px;
+                padding: 20px 10px;
+            }
+
+            .page-navigation a {
+                padding: 10px 22px;
+                font-size: 14px;
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-section h2 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Banner -->
+    <div class="banner">
+        <img src="Portfolio_Banner.png" alt="Portfolio banner">
+
+        <div class="banner-text">
+            <h1>My Portfolio</h1>
+        </div>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <nav class="page-navigation">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Graphic Design Projects -->
+    <section class="project-section graphic-section">
+        <h2>Brand Identity Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                 <a href="disneystoreproject.html">
+                    <div class="project-image">
+                        <img src="DisneyStore_Thumbnail.png" alt="Graphic Design Project 1">
+                    </div>
+                </a>
+                <h3>Disney Store Rebrand</h3>
+                <p>A branding project focused on refreshing the visual identity of Disney retail. </p>
+            </div>
+
+            <div class="project-card">
+                <a href="splashindrinkproject.html">
+                    <div class="project-image">
+                        <img src="SplashinDrinklogo_Thumbnail.png" alt="Graphic Design Project 2">
+                    </div>
+                </a>
+                <h3>Splashin - Soda Brand Identity</h3>
+                <p>This design project explores a refreshing and energetic brand personality through a custom logo and accompanying icon variations.</p>
+            </div>
+
+            <div class="project-card">
+                <a href="teawebsiteproject.html">
+                    <div class="project-image">
+                        <img src="TeaWebsite_Thumbnail.png" alt="Graphic Design Project 3">
+                    </div>
+                </a>
+                <h3>Tea Brand Website</h3>
+                <p>A website design project for a fictional tea brand, focused on creating a cohesive visual identity and an inviting online shopping experience.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- UI/UX Projects -->
+    <section class="project-section ux-section">
+        <h2>UI/UX Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <a href="carbonkioskproject.html">
+                    <div class="project-image">
+                        <img src="CarbonKiosk_Thumbnail.png" alt="UI UX Project 1">
+                    </div>
+                </a>
+                <h3>Carbon FootPrint Kiosk</h3>
+                <p>An interactive installation designed to educate users about the environmental impact of everyday choices.</p>
+            </div>
+
+            <div class="project-card">
+                <a href="vonsDUGproject.html">
+                    <div class="project-image">
+                        <img src="VonsDUG_Thumbnail.png" alt="UI UX Project 2">
+                    </div>
+                </a>
+                <h3>Vons DriveUp & Go - Service Experience Design</h3>
+                <p>A service UX/UI redesign focused on improving the Vons DriveUp & Go pickup experience through clearer app interactions, better communication, and supporting store signage.</p>
+            </div>
+
+            <div class="project-card">
+                <a href="#">
+                    <div class="project-image">
+                        <img src="UX3.png" alt="Coming Soon">
+                    </div>
+                </a>
+                <h3>ParkVegas App</h3>
+                <p>a UX/UI design project focused on simplifying finding parking on the Las Vegas Strip by using IOT & smart sensors to detect available parking.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Conceptual Projects -->
+    <section class="project-section concept-section">
+        <h2>Conceptual Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <a href="currencyredesignproject.html">
+                    <div class="project-image">
+                        <img src="CurrencyRedesign_Thumbnail.png" alt="Conceptual Project 1">
+                    </div>
+                </a>
+                <h3>USA Currency Redesign</h3>
+                <p>A conceptual graphic design project focused on reimagining the visual appearance of United States paper currency.</p>
+            </div>
+
+            <div class="project-card">
+                <a href="secretstagebbproject.html">
+                    <div class="project-image">
+                        <img src="SecretStageBB_Thumbnail.png" alt="Conceptual Project 2">
+                    </div>
+                </a>
+                <h3>Secret Stage - Blind Box</h3>
+                <p>A packaging design project inspired by the elegance and movement of ballet.</p>
+            </div>
+
+            <div class="project-card">
+                <a href="beatourposterproject.html">
+                    <div class="project-image">
+                        <img src="BeaTourPoster_Thumbnail.png" alt="Conceptual Project 3">
+                    </div>
+                </a>
+                <h3>Beabadoobe Tour Poster</h3>
+                <p>A promotional design project centered around creating a tour poster for the artist.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Design Portfolio. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

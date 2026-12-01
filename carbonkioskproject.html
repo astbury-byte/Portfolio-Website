@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carbon Footprint Kiosk</title>
+	<link rel="icon" type="image/png" href="favicon-32x32.png">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #FFF9F5;
+            color: #397C80;
+        }
+
+        /* Page Header */
+       .page-header {
+    background-color: transparent;
+    text-align: center;
+    padding: 55px 20px 25px;
+}
+
+.page-header h1 {
+    font-family: Georgia, serif;
+    color: #754A58;
+    font-size: 42px;
+    margin: 0 0 12px;
+}
+
+.page-header p {
+    margin: 0;
+    font-size: 16px;
+        }
+
+        /* Navigation */
+        .page-navigation {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 25px 20px;
+        }
+
+        .page-navigation a {
+            text-decoration: none;
+            background-color: #397C80;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 6px;
+            font-size: 15px;
+            transition: background-color 0.3s;
+        }
+
+        .page-navigation a:hover {
+            background-color: #754A58;
+        }
+
+        /* Main Content */
+        .content {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 25px 30px 70px;
+        }
+
+        .section-heading {
+            font-family: Georgia, serif;
+            color: #754A58;
+            font-size: 30px;
+            margin: 45px 0 20px;
+        }
+
+        /* Project Overview */
+        .overview {
+            background-color: #F3E2E2;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 45px;
+        }
+
+        .overview h2 {
+            font-family: Georgia, serif;
+            color: #754A58;
+            margin-top: 0;
+        }
+
+        .overview p {
+            line-height: 1.8;
+            color: #444;
+            font-size: 16px;
+        }
+
+        .project-details {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 35px;
+            margin-top: 25px;
+        }
+
+        .project-details div {
+            min-width: 150px;
+        }
+
+        .project-details h3 {
+            font-size: 14px;
+            color: #754A58;
+            margin-bottom: 6px;
+        }
+
+        .project-details p {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        /* Final Design */
+        .final-design {
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+        .final-design img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        /* Development Images */
+        .process-section {
+            margin-top: 55px;
+        }
+
+        .process-section h2 {
+            font-family: Georgia, serif;
+            color: #754A58;
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .process-section p {
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .process-image {
+            background-color: white;
+            padding: 10px;
+            border: 2px solid #A9D8D3;
+            border-radius: 8px;
+        }
+
+        .process-image img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #397C80;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            font-size: 14px;
+        }
+
+        /* Responsive Layout */
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 34px;
+            }
+
+            .content {
+                padding: 20px 20px 50px;
+            }
+
+            .section-heading,
+            .process-section h2 {
+                font-size: 26px;
+            }
+
+            .overview {
+                padding: 22px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .page-header {
+                padding: 45px 15px;
+            }
+
+            .page-header h1 {
+                font-size: 28px;
+            }
+
+            .page-navigation {
+                gap: 12px;
+                padding: 20px 10px;
+            }
+
+            .page-navigation a {
+                padding: 10px 22px;
+                font-size: 14px;
+            }
+
+            .content {
+                padding: 15px 15px 40px;
+            }
+
+            .overview {
+                padding: 20px;
+            }
+
+            .project-details {
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Page Header -->
+<header class="page-header">
+        <h1>Carbon Footprint Kiosk</h1>
+        <p>Interactive Installation | UI/UX Design</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="page-navigation">
+    <a href="portfolio.html">← Back to Portfolio</a>
+    </nav>
+
+    <main class="content">
+
+        <!-- Project Overview -->
+        <section class="overview">
+            <h2>Project Overview</h2>
+
+            <p>
+                The Carbon Footprint Kiosk is an interactive installation
+                designed to help people better understand how everyday
+                choices contribute to their personal carbon footprint.
+                Through an engaging touchscreen experience, users can
+                explore the environmental impact of common items, view
+                estimated carbon emissions, and discover alternative
+                choices that can help reduce their footprint.
+            </p>
+
+            <div class="project-details">
+
+                <div>
+                    <h3>Project Type</h3>
+                    <p>Conceptual Design</p>
+                </div>
+
+                <div>
+                    <h3>Focus</h3>
+                    <p>Interactive UI/UX Design</p>
+                </div>
+
+                <div>
+                    <h3>Tools</h3>
+                    <p>Figma, Procreate</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Final Design -->
+        <section class="final-design">
+            <h2 class="section-heading">Final Design</h2>
+
+            <div class="process-image">
+                <img src="CarbonKiosk_Final.png"
+                     alt="Final Carbon Footprint Kiosk design and interface mockups">
+            </div>
+        </section>
+
+        <!-- Design Process -->
+        <h2 class="section-heading">Design Process</h2>
+
+        <!-- Development Image 1 -->
+        <section class="process-section">
+            <h2>01. Research & Initial Concepts</h2>
+
+            <p>
+                The initial investigation explored the subject of
+                carbon footprints, everyday waste, and visual references
+                for interactive environmental installations. Mind maps
+                were used to explore the problem and generate possible
+                kiosk concepts.
+            </p>
+
+            <div class="process-image">
+                <img src="CarbonKiosk_Dev1.png"
+                     alt="Carbon Footprint Kiosk research, visual references, and initial mind maps">
+            </div>
+        </section>
+
+        <!-- Development Image 2 -->
+        <section class="process-section">
+            <h2>02. Visual Direction & Ideation</h2>
+
+            <p>
+                This stage focused on establishing the visual direction
+                through color, typography, and moodboard exploration.
+                Initial screen sketches were also developed to explore
+                how users would interact with the kiosk.
+            </p>
+
+            <div class="process-image">
+                <img src="CarbonKiosk_Dev2.png"
+                     alt="Carbon Footprint Kiosk color palette, typography, sketches, and moodboard">
+            </div>
+        </section>
+
+        <!-- Development Image 3 -->
+        <section class="process-section">
+            <h2>03. Revised Concepts</h2>
+
+            <p>
+                The concept was refined to focus more directly on
+                personal carbon footprints rather than only waste
+                accumulation. The revised screens introduced estimated
+                carbon calculations, visual comparisons, and alternative
+                choices to encourage more sustainable habits.
+            </p>
+
+            <div class="process-image">
+              <img src="CarbonKiosk_Dev3.png"
+                     alt="Revised Carbon Footprint Kiosk concept and updated interface sketches">
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+<footer>
+        <p>© 2026 My Design Portfolio. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

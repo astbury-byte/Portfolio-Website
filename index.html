@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Design Portfolio</title>
+    <link rel="icon" type="image/png" href="favicon-32x32.png">
+
+    <style>
+
+        /* =========================
+           GENERAL STYLES
+        ========================= */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background-color: #FFF9F5;
+            color: #754A58;
+            font-family: Arial, sans-serif;
+        }
+
+
+        /* =========================
+           HOME BANNER
+        ========================= */
+
+        .home-banner {
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .home-banner img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        /* Banner Text */
+
+        .banner-text {
+            position: absolute;
+            top: 57%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 90%;
+            text-align: center;
+        }
+
+        .banner-text h1 {
+            font-family: Georgia, serif;
+            font-size: 48px;
+            font-weight: normal;
+            color: #754A58;
+            margin: 0 0 12px;
+        }
+
+        .banner-text p {
+            font-size: 17px;
+            color: #754A58;
+            margin: 0;
+        }
+
+
+        /* =========================
+           HOME BUTTONS
+        ========================= */
+
+        .home-buttons {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 30px 20px 45px;
+            background-color: #FFF9F5;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #397C80;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #397C80;
+            border-radius: 6px;
+            transition: 0.3s ease;
+        }
+
+        .button:hover {
+            background-color: #754A58;
+            border-color: #754A58;
+        }
+
+        .button-outline {
+            background-color: transparent;
+            color: #397C80;
+        }
+
+        .button-outline:hover {
+            background-color: #754A58;
+            color: white;
+        }
+
+
+        /* =========================
+           SECTION LAYOUT
+        ========================= */
+
+        .section {
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 65px 30px;
+        }
+
+        .section-label {
+            color: #397C80;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+
+        /* =========================
+           ABOUT ME SECTION
+        ========================= */
+
+        .about {
+            display: flex;
+            align-items: center;
+            gap: 55px;
+        }
+
+        .about-image {
+            flex: 1;
+            background-color: #E8C9D0;
+            padding: 15px;
+            border-radius: 12px;
+        }
+
+        .about-image img {
+            display: block;
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin: 0 auto;
+        }
+
+        .about-content {
+            flex: 1.5;
+        }
+
+        .about-content h2 {
+            font-family: Georgia, serif;
+            font-size: 36px;
+            font-weight: normal;
+            margin: 10px 0 18px;
+        }
+
+        .about-content p {
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .text-link {
+            display: inline-block;
+            margin-top: 12px;
+            color: #397C80;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .text-link:hover {
+            color: #754A58;
+        }
+
+
+        /* =========================
+           EDUCATION, EXPERIENCE, SKILLS
+        ========================= */
+
+        .details {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            padding-top: 25px;
+            padding-bottom: 85px;
+        }
+
+        .detail-card {
+            background-color: #F3E2E2;
+            padding: 28px;
+            border-radius: 12px;
+            border-bottom: 5px solid #A9D8D3;
+        }
+
+        .detail-card h2 {
+            font-family: Georgia, serif;
+            font-size: 26px;
+            font-weight: normal;
+            margin-top: 0;
+        }
+
+        .detail-card p,
+        .detail-card li {
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .detail-card ul {
+            padding-left: 20px;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background-color: #397C80;
+            color: white;
+            text-align: center;
+            padding: 25px 20px;
+            font-size: 14px;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+
+        /* =========================
+           TABLET RESPONSIVE
+        ========================= */
+
+        @media screen and (max-width: 768px) {
+
+            .banner-text h1 {
+                font-size: 32px;
+            }
+
+            .banner-text p {
+                font-size: 13px;
+            }
+
+            .about {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .about-image {
+                width: 100%;
+                max-width: 400px;
+            }
+
+            .about-content {
+                width: 100%;
+            }
+
+            .details {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+
+        /* =========================
+           MOBILE RESPONSIVE
+        ========================= */
+
+        @media screen and (max-width: 480px) {
+
+            .banner-text {
+                width: 95%;
+            }
+
+            .banner-text h1 {
+                font-size: 23px;
+                margin: 5px 0;
+            }
+
+            .banner-text p {
+                font-size: 10px;
+            }
+
+            .home-buttons {
+                gap: 10px;
+                padding: 20px;
+            }
+
+            .button {
+                padding: 9px 18px;
+                font-size: 12px;
+            }
+
+            .section {
+                padding: 45px 22px;
+            }
+
+            .about-content h2 {
+                font-size: 30px;
+            }
+
+            .about-image img {
+                width: 250px;
+                height: 250px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <!-- =========================
+         HOME BANNER
+    ========================= -->
+
+    <section class="home-banner">
+
+        <img src="Portfolio_HomeBanner.png"
+             alt="Decorative turquoise portfolio banner">
+
+        <div class="banner-text">
+
+            <h1>My Design Portfolio</h1>
+
+            <p>A collection of my creative work, ideas, and projects.</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         HOME BUTTONS
+    ========================= -->
+
+    <section class="home-buttons">
+
+        <a href="portfolio.html" class="button">
+            Portfolio
+        </a>
+
+        <a href="contact.html" class="button button-outline">
+            Contact Me
+        </a>
+
+    </section>
+
+
+    <!-- =========================
+         ABOUT ME
+    ========================= -->
+
+    <section class="about section">
+
+        <div class="about-image">
+
+            <img src="Portfolio_Profile_Picture_.png"
+                 alt="Profile picture">
+
+        </div>
+
+        <div class="about-content">
+
+            <p class="section-label">GET TO KNOW ME</p>
+
+            <h2>Hello, I'm Maegan AnQi Astbury!</h2>
+
+            <p>
+                I am currently a third-year Graphic Design student
+                at the University of Nevada, Las Vegas. I have an
+                interest in visual communication, creative
+                problem-solving, and exploring how design can
+                bring ideas to life.
+            </p>
+
+            <p>
+                Through my coursework, I have gained experience
+                in graphic design, digital media, UX/UI design,
+                and web development. I enjoy experimenting with
+                different design approaches and continuing to
+                develop my skills as a designer.
+            </p>
+
+            <a href="portfolio.html" class="text-link">
+                Explore My Work →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         EDUCATION, EXPERIENCE, SKILLS
+    ========================= -->
+
+    <section class="details section">
+
+        <div class="detail-card">
+
+            <h2>Education</h2>
+
+            <p><strong>University of Nevada, Las Vegas</strong></p>
+
+            <p>Graphic Design</p>
+
+            <p>Third-Year Student</p>
+
+        </div>
+
+
+        <div class="detail-card">
+
+            <h2>Experience</h2>
+
+            <p>
+                Developed skills in customer service, communication,
+                teamwork, and problem-solving through previous
+                employment. Gained experience working in a
+                fast-paced environment, managing responsibilities,
+                and adapting to changing priorities
+            </p>
+
+        </div>
+
+
+        <div class="detail-card">
+
+            <h2>Software & Skills</h2>
+
+            <ul>
+                <li>Adobe Illustrator</li>
+                <li>Adobe Photoshop</li>
+                <li>Adobe DreamWeaver</li>
+                <li>Figma</li>
+                <li>HTML & CSS</li>
+                <li>Procreate</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer>
+
+        <p>© 2026 My Design Portfolio</p>
+
+        <p>Designed by Maegan AnQi Astbury</p>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vons DriveUp & Go - Service Experience Redesign</title>
+	<link rel="icon" type="image/png" href="favicon-32x32.png">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #FFF9F5;
+            color: #397C80;
+        }
+
+        /* Page Header */
+        .page-header {
+            background-color: transparent;
+            text-align: center;
+            padding: 55px 20px 25px;
+        }
+
+        .page-header h1 {
+            font-family: Georgia, serif;
+            color: #754A58;
+            font-size: 42px;
+            margin: 0 0 12px;
+        }
+
+        .page-header p {
+            margin: 0;
+            font-size: 16px;
+        }
+
+        /* Navigation */
+        .page-navigation {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 25px 20px;
+        }
+
+        .page-navigation a {
+            text-decoration: none;
+            background-color: #397C80;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 6px;
+            font-size: 15px;
+            transition: background-color 0.3s;
+        }
+
+        .page-navigation a:hover {
+            background-color: #754A58;
+        }
+
+        /* Main Content */
+        .content {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 25px 30px 70px;
+        }
+
+        .section-heading {
+            font-family: Georgia, serif;
+            color: #754A58;
+            font-size: 30px;
+            margin: 45px 0 20px;
+        }
+
+        /* Project Overview */
+        .overview {
+            background-color: #F3E2E2;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 45px;
+        }
+
+        .overview h2 {
+            font-family: Georgia, serif;
+            color: #754A58;
+            margin-top: 0;
+        }
+
+        .overview p {
+            line-height: 1.8;
+            color: #444;
+            font-size: 16px;
+        }
+
+        .project-details {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 35px;
+            margin-top: 25px;
+        }
+
+        .project-details div {
+            min-width: 150px;
+        }
+
+        .project-details h3 {
+            font-size: 14px;
+            color: #754A58;
+            margin-bottom: 6px;
+        }
+
+        .project-details p {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        /* Final Design */
+        .final-design {
+			text-align: center;
+            margin-bottom: 55px;
+        }
+
+        .final-design h3 {
+            font-family: Georgia, serif;
+            color: #754A58;
+            font-size: 22px;
+            margin: 30px 0 18px;
+        }
+
+        .final-design .process-image {
+            margin-bottom: 20px;
+        }
+
+        .final-design img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        /* Development Images */
+        .process-section {
+            margin-top: 55px;
+        }
+
+        .process-section h2 {
+            font-family: Georgia, serif;
+            color: #754A58;
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .process-section p {
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .process-image {
+            background-color: white;
+            padding: 10px;
+            border: 2px solid #A9D8D3;
+            border-radius: 8px;
+        }
+
+        .process-image img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #397C80;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            font-size: 14px;
+        }
+
+        /* Responsive Layout */
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 34px;
+            }
+
+            .content {
+                padding: 20px 20px 50px;
+            }
+
+            .section-heading,
+            .process-section h2 {
+                font-size: 26px;
+            }
+
+            .overview {
+                padding: 22px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .page-header {
+                padding: 45px 15px;
+            }
+
+            .page-header h1 {
+                font-size: 28px;
+            }
+
+            .page-navigation {
+                gap: 12px;
+                padding: 20px 10px;
+            }
+
+            .page-navigation a {
+                padding: 10px 22px;
+                font-size: 14px;
+            }
+
+            .content {
+                padding: 15px 15px 40px;
+            }
+
+            .overview {
+                padding: 20px;
+            }
+
+            .project-details {
+                gap: 20px;
+            }
+
+            .final-design h3 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <h1>Vons DriveUp & Go</h1>
+        <p>Service Design | UX/UI Design</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="page-navigation">
+        <a href="portfolio.html">← Back to Portfolio</a>
+    </nav>
+
+    <main class="content">
+
+        <!-- Project Overview -->
+        <section class="overview">
+            <h2>Project Overview</h2>
+
+            <p>
+                The Vons DriveUp & Go Service Experience Redesign is a
+                UX/UI and service design project focused on improving
+                the grocery pickup experience for both customers and
+                store employees. The project explores how clearer
+                communication between the mobile app, physical
+                environment, and employees can make the pickup process
+                more convenient and coordinated.
+
+                The redesign introduces improved check-in instructions,
+                flexible pickup options, clearer order status updates,
+                and supporting store signage. It also considers how
+                department workload and store capacity can affect
+                service availability, allowing employees to better
+                manage the pickup experience during busy periods.
+            </p>
+
+            <div class="project-details">
+
+                <div>
+                    <h3>Project Type</h3>
+                    <p>Service Design</p>
+                </div>
+
+                <div>
+                    <h3>Focus</h3>
+                    <p>UX/UI & Service Experience</p>
+                </div>
+
+                <div>
+                    <h3>Tools</h3>
+                    <p>Figma</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Final Design -->
+        <section class="final-design">
+            <h2 class="section-heading">Final Design</h2>
+
+            <h3>Mobile App Redesign</h3>
+
+            <div class="process-image">
+                <img src="VonsDUG_App_Final1.png"
+                     alt="Vons DriveUp & Go redesigned mobile app screens">
+            </div>
+
+            <div class="process-image">
+                <img src="VonsDUG_App_Final2.png"
+                     alt="Vons DriveUp & Go mobile app pickup flow and interface">
+            </div>
+
+            <div class="process-image">
+                <img src="VonsDUG_App_Final3.png"
+                     alt="Vons DriveUp & Go mobile app status and pickup experience screens">
+            </div>
+
+            <h3>Store Signage Redesign</h3>
+
+            <div class="process-image">
+                <img src="VonsDUG_Signage_Final1.png"
+                     alt="Vons DriveUp & Go redesigned store signage concepts">
+            </div>
+
+            <div class="process-image">
+                <img src="VonsDUG_Signage_Final2.png"
+                     alt="Vons DriveUp & Go pickup area and directional signage concepts">
+            </div>
+        </section>
+
+        <!-- Design Background -->
+        <h2 class="section-heading">Design Process</h2>
+
+        <section class="process-section">
+            <h2>01. Design Background</h2>
+
+            <p>
+                This stage established the context of the existing
+                Vons DriveUp & Go service and identified opportunities
+                to improve the overall pickup experience. The project
+                considered how customers interact with the app and
+                physical pickup area, as well as how employees manage
+                orders and coordinate handoffs.
+
+                The redesign focuses on creating a more flexible
+                service that accounts for busy store conditions,
+                unclear check-in instructions, occupied pickup spaces,
+                and communication gaps between customers and employees.
+            </p>
+
+            <div class="process-image">
+                <img src="VonsDUG_DesignBG_Dev.png"
+                     alt="Vons DriveUp & Go service design background and project context">
+            </div>
+        </section>
+
+        <!-- Design Development -->
+        <section class="process-section">
+            <h2>02. Design Development</h2>
+
+            <p>
+                The design development stage explored possible solutions
+                across the mobile app and physical store environment.
+                The app concepts focused on simplifying arrival and
+                check-in, providing clearer pickup instructions, and
+                allowing customers to respond to changing pickup
+                conditions.
+
+                Additional features considered estimated wait times,
+                order status updates, and flexible pickup options.
+                The service also explored how employees could manage
+                in-store pickup availability based on department
+                capacity. Supporting signage was developed to make
+                the pickup area easier to understand and navigate.
+            </p>
+
+            <div class="process-image">
+                <img src="VonsDUG_DesignDev1.png"
+                     alt="Vons DriveUp & Go design development exploration 1">
+            </div>
+
+            <div class="process-image">
+                <img src="VonsDUG_DesignDev2.png"
+                     alt="Vons DriveUp & Go design development exploration 2">
+            </div>
+
+            <div class="process-image">
+                <img src="VonsDUG_DesignDev3.png"
+                     alt="Vons DriveUp & Go design development exploration 3">
+            </div>
+
+            <div class="process-image">
+                <img src="VonsDUG_DesignDev4.png"
+                     alt="Vons DriveUp & Go design development exploration 4">
+            </div>
+        </section>
+
+        <!-- Design Research -->
+        <section class="process-section">
+            <h2>03. Design Research</h2>
+
+            <p>
+                The research stage examined the existing pickup
+                experience and the challenges customers and employees
+                may encounter throughout the service. Research explored
+                customer frustrations, arrival confusion, pickup delays,
+                and communication during order handoff.
+
+                Survey findings and service observations helped identify
+                opportunities for improvement, including clearer
+                instructions, better visibility into order status,
+                more flexible pickup options, and improved signage.
+                These findings informed the direction of the redesigned
+                app and supporting service touchpoints.
+            </p>
+
+            <div class="process-image">
+                <img src="VonsDUG_DesignResearch_Dev1.png"
+                     alt="Vons DriveUp & Go design research and customer findings">
+            </div>
+
+            <div class="process-image">
+                <img src="VonsDUG_DesignResearch_Dev2.png"
+                     alt="Vons DriveUp & Go research findings and service design insights">
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Design Portfolio. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
